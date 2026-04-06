@@ -1,16 +1,16 @@
 # 🏦 ATM Banking System (Java)
 
-A desktop-based ATM Simulator built using Java that mimics real-world banking operations such as account creation, login, deposit, withdrawal, and balance inquiry.
+A Java-based ATM Simulator with GUI that replicates real-world banking operations like account creation, login, deposit, withdrawal, and balance inquiry using MySQL database.
 
 ---
 
 ## 🚀 Features
 
-* 🔐 User Signup & Login (PIN Authentication)
+* 🔐 User Signup & Login (PIN-based)
 * 💰 Balance Inquiry
 * 💵 Cash Withdrawal
 * 💳 Deposit Money
-* ⚡ Fast Cash Option
+* ⚡ Fast Cash
 * 🔄 PIN Change
 * 🧾 Mini Statement
 * 🏦 MySQL Database Integration
@@ -20,39 +20,39 @@ A desktop-based ATM Simulator built using Java that mimics real-world banking op
 ## 🛠️ Tech Stack
 
 * **Language:** Java
-* **Concepts:** OOP, Swing (GUI), Event Handling
+* **UI:** Java Swing
 * **Database:** MySQL
+* **Concepts:** OOP, Event Handling
 
 ---
 
 ## 📦 Required Dependencies / Libraries
 
-Before running this project, make sure you have the following installed:
+Make sure you install and add these before running:
 
-### 1. ☕ Java Development Kit (JDK)
+### ☕ Java Development Kit (JDK)
 
-* Install **OpenJDK 17+** or higher
-* Set `JAVA_HOME` properly
-
----
-
-### 2. 🗄️ MySQL Connector (JDBC Driver)
-
-* Required to connect Java with MySQL database
-* Add `mysql-connector-java` JAR file to your project
+* Install OpenJDK 17 or above
 
 ---
 
-### 3. 📅 JCalendar Library
+### 🗄️ MySQL Connector (JDBC)
+
+* Required to connect Java with MySQL
+* Add `mysql-connector-java.jar`
+
+---
+
+### 📅 JCalendar Library
 
 * Used for date selection in Signup form
-* Add `jcalendar` JAR file to your project
+* Add `jcalendar.jar`
 
 ---
 
 ## ⚙️ Setup Instructions
 
-### 1. Clone the Repository
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/Suraj1351/ATM-Banking-System.git
@@ -60,24 +60,23 @@ git clone https://github.com/Suraj1351/ATM-Banking-System.git
 
 ---
 
-### 2. Import into IDE
+### 2. Open Project in IDE
 
 * Open **IntelliJ IDEA / Eclipse**
-* Click **Open Project**
-* Select the cloned folder
+* Click **Open**
+* Select project folder
 
 ---
 
 ### 3. Add External Libraries
 
-#### ➤ In IntelliJ IDEA:
+#### IntelliJ:
 
-* Go to **File → Project Structure → Libraries**
-* Click **+ → Add JARs**
+* File → Project Structure → Libraries
 * Add:
 
-  * `mysql-connector-java.jar`
-  * `jcalendar.jar`
+  * mysql-connector-java.jar
+  * jcalendar.jar
 
 ---
 
@@ -85,36 +84,39 @@ git clone https://github.com/Suraj1351/ATM-Banking-System.git
 
 * Install MySQL
 * Create database (example: `atm_system`)
-* Update DB credentials inside your code (usually in `Con.java`)
+* Update DB connection in your code (`Con.java`)
 
 ---
 
-### 5. Run the Project
+### 5. Run Project
 
-* Locate:
+Run this file:
 
 ```bash
 src/atm/simulator/main_Class.java
 ```
 
-* Run the file
-
 ---
 
 ## 📂 Project Structure
 
+```
 ATM-Banking-System/
 │── src/
-│   └── atm/simulator/
-│       ├── Login.java
-│       ├── Signup.java
-│       ├── Deposit.java
-│       ├── Withdrawl.java
-│       ├── BalanceEnquiry.java
-│       ├── FastCash.java
-│       ├── Pin.java
-│       ├── mini.java
-│       ├── main_Class.java
+│   └── atm/
+│       └── simulator/
+│           ├── Login.java
+│           ├── Signup.java
+│           ├── Signup2.java
+│           ├── Signup3.java
+│           ├── Deposit.java
+│           ├── Withdrawl.java
+│           ├── BalanceEnquiry.java
+│           ├── FastCash.java
+│           ├── Pin.java
+│           ├── mini.java
+│           ├── main_Class.java
+```
 
 ---
 
@@ -126,16 +128,17 @@ ATM-Banking-System/
 
 ## 🎯 Future Improvements
 
-* 🔐 Advanced security (OTP / Encryption)
-* 📊 Transaction history with UI
-* 🌐 Web-based version (Spring Boot + React)
-* 🧱 MVC architecture
+* GUI Enhancements
+* Secure Authentication
+* Transaction History UI
+* Spring Boot Backend Integration
+* React Frontend Version
 
 ---
 
 ## 👨‍💻 Author
 
-**Suraj Sambrekar**
+Suraj Sambrekar
 
 ---
 
